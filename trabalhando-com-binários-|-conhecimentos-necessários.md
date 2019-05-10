@@ -1,0 +1,1 @@
+https://www.devdungeon.com/content/working-binary-data-python
